@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Keyan Guo"
   avatar           : "keyan.jpg"
-  bio              : "I am a PhD candidate in the Department of Computer Science and Engineering at University at Buffalo, supervised by Dr. Hongxin Hu. My background is in AI and cybersecurity, and I am strongly interested in developing AI-driven solutions to address real-world security challenges and enhance AI safety and robustness."
+  bio              : "Ph.D. candidate at the University at Buffalo working on CyberAI: securing LLMs, AI agents, and AI-generated code, and using AI to protect people, especially children, from online harms."
   location         : "Buffalo, NY, USA"
   employer         :
   pubmed           : 

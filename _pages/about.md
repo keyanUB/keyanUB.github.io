@@ -49,7 +49,7 @@ I welcome research collaborations across cybersecurity, AI/ML, software engineer
 ## News
 
 <ul class="news-list">
-  <li><span class="news-date">10/2026</span> <span>I am on the <strong>2026–2027 academic job market</strong>. Please feel free to reach out!</span></li>
+  <li><span class="news-date">11/2026</span> <span>Our paper PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles is now on arXiv!</span></li>
   <li><span class="news-date">09/2026</span> <span>Our paper on how to practically protect AI agents against indirect prompt injection has been accepted by <strong>NDSS 2027</strong>!</span></li>
   <li><span class="news-date">08/2026</span> <span>Our paper on a joint security-functionality evaluation benchmark for LLMs and coding agents was accepted by <strong>EMNLP 2026 (Findings)</strong>!</span></li>
   <li><span class="news-date">06/2026</span> <span>I will serve as a Program Committee member for <strong>USENIX Security 2027</strong>.</span></li>
