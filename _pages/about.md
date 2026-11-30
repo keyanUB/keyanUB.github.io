@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a final-year Ph.D. candidate in Computer Science and Engineering at the University at Buffalo, SUNY, advised by [Dr. Hongxin Hu](https://cse.buffalo.edu/~hongxinh/). My research advances **CyberAI**, the intersection of AI and cybersecurity, with the goal of building *generative AI that protects and can be protected*: securing LLMs, AI agents, and AI-generated code against attacks, and harnessing generative AI to protect people, especially children, from online harms.
+I am a final-year Ph.D. candidate in Computer Science and Engineering at the University at Buffalo, SUNY, advised by [Dr. Hongxin Hu](https://cse.buffalo.edu/~hongxinh/). My research advances **CyberAI**, the intersection of AI and cybersecurity, with the goal of building *generative AI that protects and can be protected*: securing AI agents, LLMs, and AI-generated code against attacks, and harnessing generative AI to protect people, especially children, from online harms.
 
 **I am on the 2026–2027 academic job market.**
 
@@ -22,9 +22,9 @@ I welcome research collaborations across cybersecurity, AI/ML, software engineer
 
 ## Research Interests
 
-- **AI security and safety:** defending LLMs, multimodal models, and AI agents; securing AI-generated code
-- **AI for cybersecurity and online safety:** detecting and moderating online hate, harmful memes, and unsafe content
-- **Human-centered security:** understanding how people, especially children, experience online risks
+- **AI security and safety:** securing AI agents and coding agents, defending LLMs and multimodal models, and evaluating and improving the security of AI-generated code
+- **AI for cybersecurity and online safety:** detecting and moderating online hate, harmful memes, cyberbullying, and unsafe content targeting children
+- **Human-centered security:** understanding how people, especially children, experience online risks, to design protections that fit their needs
 
 
 ## Selected Highlights
