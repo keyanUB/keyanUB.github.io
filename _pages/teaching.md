@@ -7,7 +7,7 @@ author_profile: true
 
 I have served as a teaching assistant in the Department of Computer Science and Engineering at the University at Buffalo for courses in AI, machine learning, databases, and computer security (Fall 2020 &ndash; Fall 2024), and I contribute to AI security education through guest lectures and tutorials.
 My teaching was recognized with the **CSE Best Graduate Teaching Award** (University at Buffalo, 2022).
-A full record is in my [CV](/files/Keyan_CV.pdf).
+A full record is in my [CV](/files/Keyan_CV_public.pdf).
 
 ## Teaching Assistant
 

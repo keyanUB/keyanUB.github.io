@@ -23,6 +23,12 @@ author_profile: true
 <h2 class="pub-year">2026</h2>
 <ul class="pub-list">
   <li class="pub">
+    <span class="pub-venue">arXiv 2026</span>
+    <span class="pub-title">PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles</span>
+    <span class="pub-authors"><span class="pub-me">Keyan Guo</span>, Rupam Patir, Haipeng Cai, Hongxin Hu</span>
+    <span class="pub-venue-full">arXiv preprint arXiv:2611.33519, 2026. <a class="pub-link" href="https://arxiv.org/abs/2611.33519">[arXiv]</a></span>
+  </li>
+  <li class="pub">
     <span class="pub-venue">CCS 2026</span>
     <span class="pub-title">MMAligner: Safeguarding Multimodal Large Language Models through Representation Calibration</span>
     <span class="pub-authors">Shenyi Zhang, <span class="pub-me">Keyan Guo</span>, Zihao Wang, Xuebin Li, Lingchen Zhao, Hongxin Hu, Chao Shen, Qian Wang</span>

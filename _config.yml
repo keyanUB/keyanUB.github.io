@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Keyan's Personal Website"
 title_separator          : "-"
 name                     : &name "Keyan Guo"
-description              : &description "Keyan Guo is a Ph.D. candidate at the University at Buffalo working on AI security, trustworthy generative AI, adversarial robustness, and online safety."
+description              : &description "Keyan Guo is a Ph.D. candidate at the University at Buffalo working on CyberAI: securing AI agents, LLMs, and AI-generated code, and using generative AI to protect people, especially children, from evolving online harms."
 url                      : https://keyanub.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "keyanUB/keyanUB.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Keyan Guo"
   avatar           : "keyan.jpg"
-  bio              : "Ph.D. candidate at the University at Buffalo working on CyberAI: securing LLMs, AI agents, and AI-generated code, and using AI to protect people, especially children, from online harms."
+  bio              : "Ph.D. candidate at the University at Buffalo working on CyberAI: evolving AI against evolving threats, from securing AI agents and AI-generated code to protecting people, especially children, online."
   location         : "Buffalo, NY, USA"
   employer         :
   pubmed           : 

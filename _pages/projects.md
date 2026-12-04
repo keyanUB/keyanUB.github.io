@@ -6,19 +6,48 @@ author_profile: true
 ---
 
 <p class="projects-intro">
-  My research covers three areas: <strong>AI security and safety</strong>, making AI systems themselves trustworthy;
-  <strong>AI for cybersecurity and online safety</strong>, using AI to protect people and platforms from online harms;
-  and <strong>human-centered security</strong>, studying how people experience and perceive online risks.
+  Generative AI is both a new attack surface and a powerful new defense, and both sides keep evolving.
+  My research follows this theme, <em>evolving AI against evolving threats</em>, across three areas:
+  <strong>AI security and safety</strong>, keeping the security of AI systems in step with their growing capabilities;
+  <strong>AI for cybersecurity and online safety</strong>, building AI defenses that adapt to new online harms;
+  and <strong>human-centered security</strong>, studying how people, especially children, experience online risks.
   Selected papers from each area are summarized below; see <a href="/publications/">Publications</a> for the full list.
 </p>
 
 <section class="projects-section projects-section--ai-security-safety">
   <div class="projects-section__header">
     <h2>AI Security and Safety</h2>
-    <p>Defending LLMs against jailbreak attacks and measuring the robustness of multimodal models.</p>
+    <p>Enabling coding agents to learn security from their own failures, evaluating the security of AI-generated code, and defending LLMs against jailbreak attacks.</p>
   </div>
 
   <div class="project-showcase-list">
+    <article class="project-showcase project-showcase--no-media">
+      <div class="project-showcase__header-block">
+        <h3>PRECEPT</h3>
+        <p class="project-showcase__tag">arXiv 2026</p>
+      </div>
+      <div class="project-showcase__content">
+        <p>
+          Coding agents can fix a vulnerability once shown the failing security test, but they do not keep the lesson: in a new session, they reintroduce the same class of vulnerability about as often as agents that never made the mistake. PRECEPT introduces <em>security self-improvement</em>, in which a coding agent learns from its own security failures by evolving secure coding principles, keeping only revisions verified to improve security without breaking functionality. The learned principles carry over to tasks never seen during learning.
+        </p>
+        <div class="project-showcase__actions">
+          <a class="project-showcase__link" href="https://arxiv.org/abs/2611.33519">[arXiv]</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-showcase project-showcase--no-media">
+      <div class="project-showcase__header-block">
+        <h3>DualGauge</h3>
+        <p class="project-showcase__tag">EMNLP 2026 (Findings)</p>
+      </div>
+      <div class="project-showcase__content">
+        <p>
+          Existing benchmarks evaluate the correctness and security of AI-generated code separately, missing code that passes every functional test yet remains exploitable. DualGauge is the first fully automated framework that jointly evaluates both properties for code generated from specifications alone, using runtime execution traces and a benchmark of tasks with paired functional and security tests. Across LLMs and coding agents, even the strongest models rarely produce code that is both correct and secure.
+        </p>
+      </div>
+    </article>
+
     <article class="project-showcase">
       <div class="project-showcase__header-block">
         <h3>JBShield</h3>

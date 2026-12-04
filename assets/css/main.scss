@@ -250,6 +250,13 @@
     align-items: start;
   }
 
+  .project-showcase--no-media {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "content";
+  }
+
   .project-showcase__header-block {
     grid-area: header;
     display: flex;
@@ -433,5 +440,11 @@ pre,
       "content";
     grid-template-rows: auto;
     row-gap: 0.6rem;
+  }
+
+  .page__content .project-showcase--no-media {
+    grid-template-areas:
+      "header"
+      "content";
   }
 }
