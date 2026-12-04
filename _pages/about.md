@@ -9,7 +9,7 @@ redirect_from:
 
 I am a final-year Ph.D. candidate in Computer Science and Engineering at the University at Buffalo, SUNY, advised by [Dr. Hongxin Hu](https://cse.buffalo.edu/~hongxinh/). My research advances **CyberAI**, the intersection of AI and cybersecurity. Generative AI is both a new attack surface and a powerful new defense, and both sides keep evolving: threats to online users change faster than defenses can be retrained, and AI gains new capabilities faster than it is secured. My dissertation, ***Evolving AI Against Evolving Threats***, addresses both fronts: building AI defenses that adapt to new online harms without retraining, and enabling AI agents to improve their own security by learning from their failures.
 
-**I am on the 2026–2027 academic job market.**
+**I am on the 2026–2027 academic job market.** My research, teaching, and other application statements are shared with search committees as part of my applications and are available to committees on request.
 
 I welcome research collaborations across cybersecurity, AI/ML, software engineering, HCI, and the social sciences.
 
@@ -116,9 +116,7 @@ Dr. [Hongxin Hu](https://cse.buffalo.edu/~hongxinh/), Dr. [Haipeng Cai](https://
 
 ### High School Student Collaborators
 
-Alexander Hu (now at UCLA), Alicia Gu (now at Stanford University), David Cong (now at Duke University), Helen Qin, Ishan Ajay, Jaden Mu (now at Carnegie Mellon University), Johnson Chen, Wentai Zhao (now at the University of Michigan)
-
-<p class="home-footnote">Sorted alphabetically by first name.</p>
+I have mentored eight high school students on research projects. Several have continued to UCLA, Stanford University, Duke University, Carnegie Mellon University, and the University of Michigan.
 
 <!-- ## Site Visitors
 

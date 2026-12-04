@@ -20,7 +20,7 @@ redirect_from:
       <h2>CV Preview</h2>
       <!-- <div class="cv-preview__actions">
         <a class="btn btn--primary" href="{{ base_path }}/files/Keyan_Resume2026.pdf">Download Resume</a>
-        <a class="btn btn--inverse" href="{{ base_path }}/files/Keyan_CV.pdf">Download CV</a>
+        <a class="btn btn--inverse" href="{{ base_path }}/files/Keyan_CV_public.pdf">Download CV</a>
       </div> -->
     </div>
 
@@ -31,7 +31,7 @@ redirect_from:
     >
       <p>
         Your browser cannot display the embedded PDF.
-        Open it directly <a href="{{ base_path }}/files/Keyan_CV.pdf">here</a>.
+        Open it directly <a href="{{ base_path }}/files/Keyan_CV_public.pdf">here</a>.
       </p>
     </iframe>
   </div>
