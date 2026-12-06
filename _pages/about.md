@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a final-year Ph.D. candidate in Computer Science and Engineering at the University at Buffalo, SUNY, advised by [Dr. Hongxin Hu](https://cse.buffalo.edu/~hongxinh/). My research advances **CyberAI**, the intersection of AI and cybersecurity. Generative AI is both a new attack surface and a powerful new defense, and both sides keep evolving: threats to online users change faster than defenses can be retrained, and AI gains new capabilities faster than it is secured. My dissertation, ***Evolving AI Against Evolving Threats***, addresses both fronts: building AI defenses that adapt to new online harms without retraining, and enabling AI agents to improve their own security by learning from their failures.
+I am a final-year Ph.D. candidate in Computer Science and Engineering at the University at Buffalo, SUNY, advised by Prof. [Hongxin Hu](https://cse.buffalo.edu/~hongxinh/). **I am on the 2026–2027 academic job market.**
 
-**I am on the 2026–2027 academic job market.** My research, teaching, and other application statements are shared with search committees as part of my applications and are available to committees on request.
+My research lies in CyberAI, the intersection of AI and cybersecurity. Threats to online users keep evolving, and so does the AI we rely on to counter them. My work aims to keep AI's protection, and its own security, in step with this change. I build AI defenses that adapt to new online harms, such as new waves of hate and harmful content aimed at children, without retraining. I also study how AI systems, from LLMs to coding agents, fail under attack or produce insecure code, and how they can become more secure as they evolve, for example by learning from their own security failures. To make these protections fit real users, I also study how people, especially children, experience online risks.
 
-I welcome research collaborations across cybersecurity, AI/ML, software engineering, HCI, and the social sciences.
+My work has appeared at IEEE S&P, USENIX Security, ACM CCS, NDSS, EMNLP, and CHI. I enjoy collaborating with researchers in security, machine learning, software engineering, and HCI.
 
 <p class="home-links">
   <a href="/cv/">CV</a> &middot;
