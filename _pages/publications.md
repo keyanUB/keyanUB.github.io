@@ -29,16 +29,22 @@ author_profile: true
     <span class="pub-venue-full">arXiv preprint arXiv:2611.33519, 2026. <a class="pub-link" href="https://arxiv.org/abs/2611.33519">[arXiv]</a></span>
   </li>
   <li class="pub">
+    <span class="pub-venue">arXiv 2026</span>
+    <span class="pub-title">SoK: AI Secure Code Generation: Progress, Pitfalls, and Paths Forward</span>
+    <span class="pub-authors">Rupam Patir, <span class="pub-me">Keyan Guo</span>, Haipeng Cai, Hongxin Hu</span>
+    <span class="pub-venue-full">arXiv preprint arXiv:2606.25195, 2026. <a class="pub-link" href="https://arxiv.org/abs/2606.25195">[arXiv]</a></span>
+  </li>
+  <li class="pub">
     <span class="pub-venue">CCS 2026</span>
     <span class="pub-title">MMAligner: Safeguarding Multimodal Large Language Models through Representation Calibration</span>
     <span class="pub-authors">Shenyi Zhang, <span class="pub-me">Keyan Guo</span>, Zihao Wang, Xuebin Li, Lingchen Zhao, Hongxin Hu, Chao Shen, Qian Wang</span>
     <span class="pub-venue-full">ACM Conference on Computer and Communications Security (CCS), 2026.</span>
   </li>
   <li class="pub">
-    <span class="pub-venue">EMNLP 2026</span>
+    <span class="pub-venue">EMNLP 2026 (Findings)</span>
     <span class="pub-title">DualGauge: Automated Joint Security-Functionality Benchmarking of Specification-Only Code Generation by LLMs and Coding Agents</span>
-    <span class="pub-authors">Rupam Patir*, <span class="pub-me">Keyan Guo</span>*, Suvadra Barua, Abhijeet Pathak, Dinesh Gudimetla, Jiawei Guo, Hongxin Hu, Haipeng Cai</span>
-    <span class="pub-venue-full">Findings of the Association for Computational Linguistics: EMNLP 2026.</span>
+    <span class="pub-authors">Rupam Patir*, <span class="pub-me">Keyan Guo</span>*, Suvadra Barua, Jiawei Guo, Abhijeet Pathak, Dinesh Gudimetla, Hongxin Hu, Haipeng Cai</span>
+    <span class="pub-venue-full">Findings of the Association for Computational Linguistics: EMNLP 2026. <a class="pub-link" href="https://aclanthology.org/2026.findings-emnlp.1335/">[ACL Anthology]</a></span>
   </li>
   <li class="pub">
     <span class="pub-venue">CHI 2026</span>
@@ -50,6 +56,12 @@ author_profile: true
 
 <h2 class="pub-year">2025</h2>
 <ul class="pub-list">
+  <li class="pub">
+    <span class="pub-venue">arXiv 2025</span>
+    <span class="pub-title">Fortifying LLM-Based Code Generation with Graph-Based Reasoning on Secure Coding Practices</span>
+    <span class="pub-authors">Rupam Patir, <span class="pub-me">Keyan Guo</span>, Haipeng Cai, Hongxin Hu</span>
+    <span class="pub-venue-full">arXiv preprint arXiv:2510.09682, 2025. <a class="pub-link" href="https://arxiv.org/abs/2510.09682">[arXiv]</a></span>
+  </li>
   <li class="pub">
     <span class="pub-venue">EMNLP 2025</span>
     <span class="pub-title">HVGuard: Utilizing Multimodal Large Language Models for Hateful Video Detection</span>
@@ -78,19 +90,19 @@ author_profile: true
     <span class="pub-venue">JCISSE 2025</span>
     <span class="pub-title">AI-Cybersecurity Education Through Designing AI-based Cyberharassment Detection Lab</span>
     <span class="pub-authors">Ebuka Okpala, Nishant Vishwamitra, <span class="pub-me">Keyan Guo</span>, Song Liao, Long Cheng, Hongxin Hu, Xiaohong Yuan, Jeannette Wade, Sajad Khorsandroo</span>
-    <span class="pub-venue-full">Journal of the Colloquium for Information Systems Security Education (JCISSE), vol. 12, no. 1, 2025.</span>
+    <span class="pub-venue-full">Journal of the Colloquium for Information Systems Security Education (JCISSE), vol. 12, no. 1, 2025. <a class="pub-link" href="https://journal.cisse.info/jcisse/article/view/194">[Article]</a></span>
   </li>
   <li class="pub">
     <span class="pub-venue">JCISSE 2025</span>
     <span class="pub-title">Enhancing AI-Centered Social Cybersecurity Education through Learning Platform Design</span>
     <span class="pub-authors">Nishant Vishwamitra, Ebuka Okpala, Song Liao, <span class="pub-me">Keyan Guo</span>, Sandeep Shah, Hongxin Hu, Xiaohong Yuan, Long Cheng</span>
-    <span class="pub-venue-full">Journal of the Colloquium for Information Systems Security Education (JCISSE), vol. 12, no. 1, 2025.</span>
+    <span class="pub-venue-full">Journal of the Colloquium for Information Systems Security Education (JCISSE), vol. 12, no. 1, 2025. <a class="pub-link" href="https://journal.cisse.info/index.php/jcisse/article/view/204">[Article]</a></span>
   </li>
   <li class="pub">
     <span class="pub-venue">FutureG 2025</span>
     <span class="pub-title">Towards LLM-Assisted Vulnerability Detection and Repair for Open-Source 5G UE Implementations</span>
     <span class="pub-authors">Rupam Patir, Qiqing Huang, <span class="pub-me">Keyan Guo</span>, Wanda Guo, Guofei Gu, Haipeng Cai, Hongxin Hu</span>
-    <span class="pub-venue-full">Workshop on Security and Privacy of Next-Generation Networks (FutureG), co-located with NDSS 2025.</span>
+    <span class="pub-venue-full">Workshop on Security and Privacy of Next-Generation Networks (FutureG), co-located with NDSS 2025. <a class="pub-link" href="https://www.ndss-symposium.org/ndss-paper/auto-draft-564/">[Paper]</a></span>
   </li>
 </ul>
 
@@ -139,8 +151,8 @@ author_profile: true
   <li class="pub">
     <span class="pub-venue">SKM 2023</span>
     <span class="pub-title">Understanding and Measuring Robustness of Vision and Language Multimodal Models</span>
-    <span class="pub-authors">Nishant Vishwamitra, <span class="pub-me">Keyan Guo</span>, Hongxin Hu, Ziming Zhao, Feng Luo</span>
-    <span class="pub-venue-full">International Conference on Secure Knowledge Management (SKM), 2023. <a class="pub-link" href="/files/papers/MultimodelRobustness.pdf">[PDF]</a></span>
+    <span class="pub-authors">Nishant Vishwamitra, <span class="pub-me">Keyan Guo</span>, Hongxin Hu, Ziming Zhao, Long Cheng, Feng Luo</span>
+    <span class="pub-venue-full">International Conference on Secure Knowledge Management (SKM), 2023.</span>
   </li>
   <li class="pub">
     <span class="pub-venue">SmartSP 2023</span>
@@ -160,8 +172,8 @@ author_profile: true
   </li>
   <li class="pub">
     <span class="pub-venue">AutoSec 2022</span>
-    <span class="pub-title">Understanding the Effects of Paint Colors on LiDAR Perceptions</span>
+    <span class="pub-title">Demo: Understanding the Effects of Paint Colors on LiDAR Point Cloud Intensities</span>
     <span class="pub-authors">Shaik Sabiha, <span class="pub-me">Keyan Guo</span>, Foad Hajiaghajani, Chunming Qiao, Hongxin Hu, Ziming Zhao</span>
-    <span class="pub-venue-full">Workshop on Automotive and Autonomous Vehicle Security (AutoSec), 2022.</span>
+    <span class="pub-venue-full">Workshop on Automotive and Autonomous Vehicle Security (AutoSec), 2022. <a class="pub-link" href="https://www.ndss-symposium.org/wp-content/uploads/autosec2022_23039_paper.pdf">[PDF]</a></span>
   </li>
 </ul>

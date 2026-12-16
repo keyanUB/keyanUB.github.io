@@ -21,11 +21,16 @@ author_profile: true
   </div>
 
   <div class="project-showcase-list">
-    <article class="project-showcase project-showcase--no-media">
+    <article class="project-showcase">
       <div class="project-showcase__header-block">
         <h3>PRECEPT</h3>
         <p class="project-showcase__tag">arXiv 2026</p>
       </div>
+      <figure class="project-showcase__media">
+        <a href="/images/papers/precept-framework.png" aria-label="Enlarge the PRECEPT diagram">
+          <img src="/images/papers/precept-framework.png" width="1204" height="488" alt="PRECEPT tests a library of coding principles, analyzes failures, drafts revisions, and checks whether to keep each change." />
+        </a>
+      </figure>
       <div class="project-showcase__content">
         <p>
           Coding agents can fix a vulnerability once shown the failing security test, but they do not keep the lesson: in a new session, they reintroduce the same class of vulnerability about as often as agents that never made the mistake. PRECEPT introduces <em>security self-improvement</em>, in which a coding agent learns from its own security failures by evolving secure coding principles, keeping only revisions verified to improve security without breaking functionality. The learned principles carry over to tasks never seen during learning.
@@ -36,15 +41,23 @@ author_profile: true
       </div>
     </article>
 
-    <article class="project-showcase project-showcase--no-media">
+    <article class="project-showcase">
       <div class="project-showcase__header-block">
         <h3>DualGauge</h3>
         <p class="project-showcase__tag">EMNLP 2026 (Findings)</p>
       </div>
+      <figure class="project-showcase__media">
+        <a href="/images/papers/dualgauge-framework.png" aria-label="Enlarge the DualGauge diagram">
+          <img src="/images/papers/dualgauge-framework.png" width="1578" height="594" alt="DualGauge generates candidate programs, runs them, evaluates functionality and security, and aggregates the results." />
+        </a>
+      </figure>
       <div class="project-showcase__content">
         <p>
           Existing benchmarks evaluate the correctness and security of AI-generated code separately, missing code that passes every functional test yet remains exploitable. DualGauge is the first fully automated framework that jointly evaluates both properties for code generated from specifications alone, using runtime execution traces and a benchmark of tasks with paired functional and security tests. Across LLMs and coding agents, even the strongest models rarely produce code that is both correct and secure.
         </p>
+        <div class="project-showcase__actions">
+          <a class="project-showcase__link" href="https://aclanthology.org/2026.findings-emnlp.1335/">[Paper]</a>
+        </div>
       </div>
     </article>
 
@@ -78,9 +91,6 @@ author_profile: true
         <p>
           This paper measures how robust vision-language multimodal models are when their inputs or assumptions shift, identifying where cross-modal systems become brittle before they are used in security-sensitive settings. It laid the groundwork for my later work on multimodal moderation.
         </p>
-        <div class="project-showcase__actions">
-          <a class="project-showcase__link" href="/files/papers/MultimodelRobustness.pdf">[Paper]</a>
-        </div>
       </div>
     </article>
   </div>

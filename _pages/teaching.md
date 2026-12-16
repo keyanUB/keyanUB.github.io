@@ -25,7 +25,7 @@ Responsibilities included designing and grading projects and labs, developing co
 <ul class="teaching-list">
   <li>
     <strong>Guest Lecture: AI Security and Adversarial Machine Learning</strong><br>
-    CSE 4/565 Computer Security, University at Buffalo, every fall since 2024 (Fall 2024 &ndash; Fall 2026)<br>
+    CSE 465/565 Computer Security, University at Buffalo, every fall since 2024 (Fall 2024 &ndash; Fall 2026)<br>
     <span class="teaching-desc">Lectures for the combined undergraduate and graduate computer security course, reaching over 300 students in total. The lectures introduce security risks specific to AI systems and cover three topics:</span>
     <ul class="teaching-topics">
       <li><em>AI security:</em> how machine learning systems can be attacked and defended, and why they need their own threat models.</li>
